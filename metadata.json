@@ -1,0 +1,5 @@
+{
+  "name": "Haptic Feedback Simulator",
+  "description": "Converts digital events into visual haptic patterns.",
+  "requestFramePermissions": []
+}
